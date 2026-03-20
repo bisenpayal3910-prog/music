@@ -1,0 +1,127 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+   color: #13313c;
+    background-color: #f1eee9 ;
+}
+nav{
+    margin:50px 50px;
+    font-size:21px;
+    display: flex;
+    justify-content:space-between;
+    font-family: Poppins, sans-serif; 
+
+    
+}
+nav ul{
+    display: flex;
+    gap: 30px;
+    list-style: none; 
+    
+}
+nav ul a{
+     text-decoration: none;
+    
+     color: #13313c;
+}
+nav ul a:hover{
+    color: #f54725;
+    text-decoration: underline;
+    /* line-height: 1.5; */
+}
+
+button{
+    padding: 10px;
+    background-color: #f9d678;
+    border-radius: 10px;
+        border: none;
+        font-family: Poppins, sans-serif;
+    
+}
+button a{
+    text-decoration: none;
+    
+    font-weight: 500;
+}
+
+button a:hover{
+    padding: 10px;
+    border-radius: 10px;
+        border: none;
+        font-family: Poppins, sans-serif;
+    background-color: #f54725;
+    transform: scale(1);
+}
+.hero{
+    display: flex;
+    justify-content: space-between;
+    padding: 50px;
+    margin: 50px;
+    font-size: 15px;
+    line-height: 1.2;
+    color: #13313c;
+}
+.image{
+    width: 500px;
+    height: 500px;
+    padding: 10;
+}
+.content{
+    margin-top: 6em;
+    align-items: center;
+    font-weight: 200;
+    line-height: 1.5;
+}
+
+/* // Animation for image and content */
+.image{
+   
+    opacity: 0;
+    transform: translateX(100px);
+    animation: slideRight 1.5s ease forwards;
+}
+
+@keyframes slideRight{
+    to{
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+.content{
+    opacity: 0;
+    transform: translateX(-100px);
+    animation: slideLeft 1.5s ease forwards;
+}
+@keyframes slideLeft{
+    to{
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+/* // Responsive design for smaller screens */
+
+@media (max-width: 768px) {
+
+    nav{
+        flex-direction: column;
+        align-items: center;
+    }
+
+    nav ul{
+        flex-direction: column;
+        gap: 15px;
+    }
+    .hero{
+        flex-direction: column;
+        text-align: center;
+    }
+    .image{
+        width: 100%;
+        height: auto;
+        margin-bottom: 20px;
+    }
+}
+  
